@@ -1,0 +1,84 @@
+site_name: Tenex-Lab Calendrier
+site_description: Documentation pédagogique technique pour le projet apprenant Tenex-Lab Calendrier.
+site_author: IUT - Développement d'application
+repo_name: tenex-lab-calendrier
+copyright: © Tenex-Lab 2026 — Made with Material for MkDocs
+
+theme:
+  name: material
+  language: fr
+  logo: assets/images/tenex-lab-logo.png
+  favicon: assets/images/tenex-lab-logo.png
+  features:
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - content.code.copy
+    - content.code.annotate
+    - search.highlight
+    - search.suggest
+  palette:
+    - scheme: default
+      primary: green
+      accent: lime
+
+extra_css:
+  - assets/stylesheets/extra.css
+
+extra:
+  generator: false
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.tabbed:
+      alternate_style: true
+
+nav:
+  - Accueil: index.md
+  - Projet:
+      - Présentation du projet: projet/presentation.md
+      - Fonctionnalités attendues: projet/fonctionnalites.md
+  - Mise en route:
+      - Installation de l'environnement: mise-en-route/installation.md
+      - Environnement Red Hat et Podman: mise-en-route/environnement-redhat-podman.md
+      - Arborescence de l'application: mise-en-route/arborescence.md
+  - Base de données:
+      - PostgreSQL: base-de-donnees/postgresql.md
+      - Annexes SQL: annexes/sql.md
+  - Backend Express:
+      - Serveur Express: backend/serveur-express.md
+      - Connexion à PostgreSQL: backend/connexion-postgresql.md
+      - API des apprentis: backend/api-apprentis.md
+      - API des présences: backend/api-presences.md
+      - API des sprints: backend/api-sprints.md
+  - Interface:
+      - Style du calendrier: interface/style-calendrier.md
+      - Interface calendrier: interface/calendrier.md
+      - Modifier une présence: interface/modifier-presence.md
+      - Export CSV: interface/export-csv.md
+      - Import CSV: interface/import-csv.md
+      - Statistiques: interface/statistiques.md
+  - Annexes:
+      - Annexes JavaScript: annexes/javascript.md
+      - Erreurs fréquentes: annexes/erreurs-frequentes.md
+  - Finalisation du projet:
+      - Rendu final: projet/rendu-final.md
+      - Grille d'évaluation: projet/grille-evaluation.md
